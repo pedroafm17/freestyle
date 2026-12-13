@@ -12,6 +12,9 @@ function attdata(){
     }else{
         faltando.textContent = "Faltam"
     }
+    if(diasfaltando+1 <= 0){
+        faltando.textContent = "Já se foram";
+    }
 }
 
 function attdata2(){
@@ -29,6 +32,9 @@ function attdata2(){
     }else{
         faltando.textContent = "Faltam"
     }
+    if(diasfaltando+1 <= 0){
+        faltando.textContent = "Já se foram";
+    }
 }
 
 function attdata3(){
@@ -45,6 +51,9 @@ function attdata3(){
     }else{
         faltando.textContent = "Faltam"
     }
+    if(diasfaltando+1 <= 0){
+        faltando.textContent = "Já se foram";
+    }
 }
 
 function attdata4(){
@@ -54,7 +63,7 @@ function attdata4(){
     const faltando = document.getElementById("faltar")
 
     const diferenca = dataalvo-datatual;
-    const diasfaltando = Math.floor(diferenca/(1000*60*60*24))
+    const diasfaltando = Math.floor(diferenca/(1000*60*60*24)   )
 
     local.textContent = `${diasfaltando+1}`;
 
@@ -62,6 +71,9 @@ function attdata4(){
         faltando.textContent = "Falta"
     }else{
         faltando.textContent = "Faltam"
+    }
+    if(diasfaltando+1 <= 0){
+        faltando.textContent = "Já se foram";
     }
 }
 
